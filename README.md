@@ -5,7 +5,7 @@ job description) using an AI model, and returns a scored, structured feedback da
 overall score, ATS compatibility, detected/missing skills, keyword matching, strengths,
 weaknesses, section-by-section analysis, and improvement suggestions.
 
-**Developed by:** Atharva Joshi & Ashwin Mukati (Section: 5E)
+**Developed by:** Atharva Joshi (Section: 5E)
 
 ---
 
